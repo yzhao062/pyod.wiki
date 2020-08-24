@@ -13,6 +13,10 @@ If you want to run neural-net based models, please first install **Keras** + a b
 
 ***
 
+You can also check this issue for working TF and keras version: https://github.com/yzhao062/pyod/issues/219
+
+***
+
 
 Here are some potential error messages you may encounter:
 
